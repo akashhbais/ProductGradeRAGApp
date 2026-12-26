@@ -1,3 +1,12 @@
 [
-  {"question": "Replace with a question about your PDF", "expected": "short exact phrase from the answer passage"}
+  {"question": "Which optimizer was used for training?", "expected": "Adam optimizer"},
+  {"question": "Which regularization technique softens the target labels?", "expected": "label smoothing"},
+  {"question": "How many sentence pairs were in the English-German dataset?", "expected": "4.5 million"},
+  {"question": "What GPUs were used to train the models?", "expected": "P100"},
+  {"question": "How long did the big model take to train?", "expected": "3.5 days"},
+  {"question": "Why are the dot products scaled?", "expected": "extremely small gradients"},
+  {"question": "How does the model encode token positions?", "expected": "positional encodings"},
+  {"question": "What connects the sub-layers in the encoder?", "expected": "residual connection"},
+  {"question": "Which parsing dataset tested generalization?", "expected": "Penn Treebank"},
+  {"question": "What attention mechanism runs several layers in parallel?", "expected": "Multi-Head Attention"}
 ]
