@@ -3,6 +3,7 @@ import pydantic
 
 class RAGChunkAndSrc(pydantic.BaseModel):
     chunks: list[str]
+    pages: list[str]
     source_id: str = None
 
 
